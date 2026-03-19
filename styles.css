@@ -1,0 +1,152 @@
+/* IMPORT DES POLICES */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Quicksand:wght@400;600;700&display=swap');
+
+/* BASE */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #f5f7fa;
+}
+
+/* TITRES */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Quicksand', sans-serif;
+    color: #13447f;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+
+/* LEFT SIDE */
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 44.8px;
+    margin: 0 0 24px 0;
+}
+
+.hero-text h1 span {
+    color: #065CC2;
+}
+
+.hero-text p {
+    font-family: 'Roboto', sans-serif;
+    color: sgrb;
+    font : 17.6px;
+    margin: 0 0 30px 0;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.stats h2 {
+    color: #065CC2;
+    font-size: 32px;
+    margin: 0;
+}
+
+.stats span {
+    color: #777;
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* BUTTONS */
+.buttons button {
+    padding: 12px 25px;
+    margin-right: 15px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+}
+
+.primary {
+    background: #2f6df6;
+    color: white;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #ccc;
+}
+
+/* RIGHT SIDE */
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 350px;
+    border-radius: 20px;
+}
+
+/* TAGS */
+.tag {
+    position: absolute;
+    background: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+    font-size: 14px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.tag1 {
+    top: 20px;
+    left: -40px;
+}
+
+.tag2 {
+    bottom: 20px;
+    left: -40px;
+}
+
+.tag3 {
+    right: -40px;
+    top: 50%;
+}
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: flex-end; /* pousse le menu à droite */
+    align-items: center;
+    padding: 20px 80px;
+    background: #f5f7fa;
+}
+/* LOGO */
+.logo {
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+/* MENU HAMBURGER */
+.menu-icon {
+    width: 30px;
+    height: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+/* LES 3 BARRES */
+.menu-icon span {
+    display: block;
+    height: 3px;
+    background: #333;
+    border-radius: 5px;
+}
